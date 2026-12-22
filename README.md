@@ -62,93 +62,83 @@
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 1. [Audio Deepfake Detector](https://github.com/Vivek2746B/audio-deepfake-detector)
 
-### Audio Deepfake Detector
+- Tells real speech apart from AI-generated speech.
+- Uses PLP / RASTA-PLP audio features with an XGBoost classifier.
+- Streamlit app for single files, plus a CLI for batch scoring.
 
-Tells real speech apart from AI-generated speech using PLP / RASTA-PLP audio features and an XGBoost classifier. Ships with a Streamlit app for single files and a CLI for batch scoring.
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-</p>
+### 2. [Auto-Recruit](https://github.com/Vivek2746B/Auto-Recruit-Multi-Agent-RAG)
 
-<a href="https://github.com/Vivek2746B/audio-deepfake-detector"><img src="https://img.shields.io/badge/View%20Repo-6366F1?style=for-the-badge&logo=github&logoColor=white" /></a>
+- Applicant tracking system that scores resumes against a job description.
+- Two LangGraph agents: one extracts details, one evaluates the fit.
+- Vector search on PGVector, kept separate for each candidate session.
 
-</td>
-<td width="50%" valign="top">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/PGVector-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
 
-### Auto-Recruit
+### 3. [AI Study Concierge](https://github.com/Vivek2746B/AI-study-flow)
 
-An applicant tracking system that scores resumes against a job description. Two LangGraph agents split the work: one extracts, one evaluates. Vector search runs on PGVector with per-session isolation.
+- Turns a topic, a question or a PDF into a summary, flashcards and a quiz.
+- Adjusts depth by difficulty level: beginner, intermediate or advanced.
+- Forces every model answer into a strict JSON format.
 
-<p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/PGVector-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/CLI-000000?style=flat-square&logo=gnubash&logoColor=white" />
 
-<a href="https://github.com/Vivek2746B/Auto-Recruit-Multi-Agent-RAG"><img src="https://img.shields.io/badge/View%20Repo-8B5CF6?style=for-the-badge&logo=github&logoColor=white" /></a>
+### 4. [Churn Prediction](https://github.com/Vivek2746B/churn-prediction-model)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- Predicts how likely a customer is to leave, and sorts them into low, medium or high risk.
+- Flask REST API with single and batch prediction endpoints.
+- React dashboard, plus a model registry that tracks metrics for each version.
 
-### AI Study Concierge
-
-Turns a topic, a question or a PDF into a summary, flashcards and a quiz. Adjusts depth by difficulty level and forces every model response into a strict JSON schema.
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/CLI-000000?style=flat-square&logo=gnubash&logoColor=white" />
-</p>
-
-<a href="https://github.com/Vivek2746B/AI-study-flow"><img src="https://img.shields.io/badge/View%20Repo-EC4899?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-### Churn Prediction
-
-Predicts customer churn probability and buckets customers into low / medium / high risk. Flask REST API with single and batch endpoints, a React dashboard, and a model registry tracking metrics per version.
-
-<p>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
-
-<a href="https://github.com/Vivek2746B/churn-prediction-model"><img src="https://img.shields.io/badge/View%20Repo-F59E0B?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 
 ---
 
 ## Research &amp; Training
 
-| | |
-|---|---|
-| **Paper** | Comparative study on audio deepfake detection |
-| **Google &amp; Kaggle** | 5-Day AI Agents Intensive Course |
-| **Google &amp; EduSkills** | AI-ML Virtual Internship, 8 weeks &mdash; Grade O, 96% |
-| **NVIDIA DLI** | Hands-on training in agentic AI applications |
-| **Wipro TalentNext** | Data Science with Python |
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="28%">Category</th>
+      <th align="left" width="40%">Title</th>
+      <th align="left" width="32%">Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Research Paper</b></td>
+      <td>Audio Deepfake Detection: A Comparative Study</td>
+      <td>Published</td>
+    </tr>
+    <tr>
+      <td><b>Google &amp; EduSkills</b></td>
+      <td>AI-ML Virtual Internship</td>
+      <td>8 weeks &middot; Grade O &middot; 96%</td>
+    </tr>
+    <tr>
+      <td><b>Google &amp; Kaggle</b></td>
+      <td>5-Day AI Agents Intensive Course</td>
+      <td>Completed</td>
+    </tr>
+    <tr>
+      <td><b>NVIDIA DLI</b></td>
+      <td>Agentic AI Applications</td>
+      <td>Hands-on training</td>
+    </tr>
+    <tr>
+      <td><b>Wipro TalentNext</b></td>
+      <td>Data Science with Python</td>
+      <td>Completed</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
 <div align="center">
 
 **Currently working on** a final-year capstone in security and governance for autonomous AI agents.
-
-<br /><br />
-
-<a href="mailto:nairv7164@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch-6366F1?style=for-the-badge&logo=minutemailer&logoColor=white" /></a>
 
 </div>
