@@ -2,13 +2,7 @@
 
 <h1>Hi, I'm Vivek S Nair</h1>
 
-<h3>AI &amp; ML Engineering Student &nbsp;·&nbsp; Chennai, India</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/B.Tech%20CSE-AI%20%26%20ML-6366F1?style=flat-square" />
-  <img src="https://img.shields.io/badge/SRM%20Vadapalani-Class%20of%202027-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/CGPA-8.793-EC4899?style=flat-square" />
-</p>
+<h3>Final-year B.Tech CSE (AI &amp; ML) Student</h3>
 
 <p>
   <a href="mailto:nairv7164@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -17,22 +11,6 @@
 </p>
 
 </div>
-
----
-
-### `>` whoami
-
-```python
-vivek = {
-    "role"      : "Final-year B.Tech CSE (AI & ML)",
-    "college"   : "SRM Institute of Science and Technology, Vadapalani",
-    "graduates" : 2027,
-    "codes_in"  : ["Python", "SQL"],
-    "builds"    : ["ML models", "LLM / RAG pipelines", "REST APIs"],
-    "learning"  : ["Data Structures & Algorithms", "Deep Learning"],
-    "open_to"   : "Software Engineering & AI/ML roles",
-}
-```
 
 ---
 
