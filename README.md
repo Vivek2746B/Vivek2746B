@@ -1,6 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:EC4899&height=190&section=header&text=Vivek%20S%20Nair&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20ML%20Engineering%20Student%20%7C%20Chennai,%20India&descAlignY=56&descSize=16" width="100%" alt="Vivek S Nair" />
+<h1>Hi, I'm Vivek S Nair</h1>
+
+<h3>AI &amp; ML Engineering Student &nbsp;·&nbsp; Chennai, India</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/B.Tech%20CSE-AI%20%26%20ML-6366F1?style=flat-square" />
+  <img src="https://img.shields.io/badge/SRM%20Vadapalani-Class%20of%202027-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/CGPA-8.793-EC4899?style=flat-square" />
+</p>
 
 <p>
   <a href="mailto:nairv7164@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -19,7 +27,6 @@ vivek = {
     "role"      : "Final-year B.Tech CSE (AI & ML)",
     "college"   : "SRM Institute of Science and Technology, Vadapalani",
     "graduates" : 2027,
-    "cgpa"      : 8.793,
     "codes_in"  : ["Python", "SQL"],
     "builds"    : ["ML models", "LLM / RAG pipelines", "REST APIs"],
     "learning"  : ["Data Structures & Algorithms", "Deep Learning"],
@@ -160,20 +167,10 @@ Predicts customer churn probability and buckets customers into low / medium / hi
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Vivek2746B&show_icons=true&hide_border=true&title_color=8B5CF6&icon_color=EC4899&hide=issues&card_width=420" alt="GitHub stats" />
-
-</div>
-
----
-
-<div align="center">
-
 **Currently working on** a final-year capstone in security and governance for autonomous AI agents.
 
-<br />
+<br /><br />
 
 <a href="mailto:nairv7164@gmail.com"><img src="https://img.shields.io/badge/Get%20in%20touch-6366F1?style=for-the-badge&logo=minutemailer&logoColor=white" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:8B5CF6,100:6366F1&height=100&section=footer" width="100%" />
 
 </div>
